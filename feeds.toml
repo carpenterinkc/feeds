@@ -17,3 +17,10 @@ title = "Claude Blog: Agents"
 url = "https://claude.com/resources/articles?use-cases=agents"
 description = "Agents posts from the Claude blog."
 link_pattern = '^https://claude\.com/resources/articles/[^/]+/?$'
+
+[[feed]]
+slug = "ljworld-ku-mens-basketball"
+title = "Journal-World: KU Men's Basketball"
+url = "https://www2.ljworld.com/sports/ku-mens-basketball/"
+description = "KU men's basketball coverage from the Lawrence Journal-World."
+link_pattern = '^https://www2\.ljworld\.com/sports/ku-mens-basketball/\d{4}/[a-z]{3}/\d{1,2}/[^/]+/?$'
