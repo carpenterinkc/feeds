@@ -139,6 +139,20 @@ class ListingParser(HTMLParser):
         self._recent_text = (self._recent_text + " " + data)[-400:]
 
 
+URL_DATE_RE = re.compile(r"/(\d{4})/([a-z]{3})/(\d{1,2})/")
+
+
+def url_date(url: str) -> datetime | None:
+    """Date from a /YYYY/mon/DD/ path (WordPress news sites). Opt in with date_from_url."""
+    m = URL_DATE_RE.search(url)
+    if not m:
+        return None
+    try:
+        return datetime.strptime(" ".join(m.groups()), "%Y %b %d").replace(hour=12, tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
 def slug_of(url: str) -> str:
     """Last path segment, used to recognise the same post at a new address."""
     return url.rstrip("/").rsplit("/", 1)[-1]
@@ -234,6 +248,8 @@ def run_feed(feed: dict, pages_base: str) -> None:
             print(f"  + new: {p['title']}")
         rec["title"] = p["title"]
         date = p["date"] or parse_date(rec.get("published", "")) or None
+        if feed.get("date_from_url"):
+            date = url_date(p["url"]) or date
         rec["date"] = (date or datetime.fromisoformat(rec["first_seen"])).isoformat()
 
     items = sorted(state.values(), key=lambda r: r["date"], reverse=True)[:MAX_ITEMS]
