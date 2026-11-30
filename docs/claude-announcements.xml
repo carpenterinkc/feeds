@@ -6,7 +6,14 @@
 <description>Product announcements from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-announcements.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 13:50:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 23:39:03 +0000</lastBuildDate>
+<item>
+<title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
+<link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
+<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Your apps can now open in Claude, and Claude can work in them</title>
 <link>https://claude.com/resources/articles/interactive-connectors-full-tool</link>
