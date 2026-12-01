@@ -25,3 +25,13 @@ url = "https://www2.ljworld.com/sports/ku-mens-basketball/"
 description = "KU men's basketball coverage from the Lawrence Journal-World."
 link_pattern = '^https://www2\.ljworld\.com/sports/ku-mens-basketball/\d{4}/[a-z]{3}/\d{1,2}/[^/]+/?$'
 date_from_url = true
+
+[[feed]]
+slug = "kcbj-morning-edition"
+type = "email"
+title = "Kansas City Business Journal: Morning Edition"
+url = "https://www.bizjournals.com/kansascity"
+description = "Each story from the KCBJ Morning Edition newsletter."
+source_env = "KCBJ_FEED_URL"
+link_pattern = '^https://www\.bizjournals\.com/kansascity/(news|research)/'
+skip_titles = ["Read full story >", "Read full story"]
