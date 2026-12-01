@@ -27,6 +27,8 @@ jobs:
       - name: Build feeds
         id: build
         continue-on-error: true
+        env:
+          KCBJ_FEED_URL: ${{ secrets.KCBJ_FEED_URL }}
         run: python build_feeds.py
 
       - name: Commit changes

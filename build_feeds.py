@@ -11,8 +11,10 @@ A failed feed keeps its last good XML; it is never overwritten with nothing.
 
 from __future__ import annotations
 
+import base64
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -22,7 +24,8 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, urlunsplit
+import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
@@ -263,6 +266,82 @@ def run_feed(feed: dict, pages_base: str) -> None:
     (DOCS / f"{slug}.xml").write_text(build_rss(feed, items, self_url))
 
 
+# ---------------------------------------------------------------------------
+# Email newsletters -> one item per story.
+# The newsletter is delivered to a Kill the Newsletter address; its Atom feed
+# URL is private, so it comes from an environment variable (a repo secret),
+# never from feeds.toml. Only headlines and cleaned article links are published.
+
+ATOM = {"a": "http://www.w3.org/2005/Atom"}
+CLICK_RE = re.compile(r"/click/[^/]+/([A-Za-z0-9_=-]+)")
+NUM_DATE_RE = re.compile(r"/(\d{4})/(\d{2})/(\d{2})/")
+ANCHOR_RE = re.compile(r"<a\b[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>", re.S | re.I)
+
+
+def unwrap_link(href: str) -> str:
+    """Decode an email click-tracking redirect to its real target, then drop the query."""
+    m = CLICK_RE.search(href)
+    if m:
+        b = m.group(1)
+        try:
+            href = base64.urlsafe_b64decode(b + "=" * (-len(b) % 4)).decode("utf-8", "ignore")
+        except Exception:
+            return ""
+    u = urlsplit(html.unescape(href))
+    return urlunsplit((u.scheme, u.netloc, u.path, "", ""))
+
+
+def run_email_feed(feed: dict, pages_base: str) -> str:
+    slug = feed["slug"]
+    src = os.environ.get(feed["source_env"], "").strip()
+    print(f"• {slug}: email feed from ${feed['source_env']}")
+    if not src:
+        print(f"  - skipped: secret {feed['source_env']} is not set")
+        return "skipped"
+    pattern = re.compile(feed["link_pattern"])
+    skip_titles = {t.lower() for t in feed.get("skip_titles", [])}
+    root = ET.fromstring(fetch(src))
+    stories = {}
+    for entry in root.findall("a:entry", ATOM):
+        when = entry.findtext("a:published", namespaces=ATOM) or entry.findtext("a:updated", namespaces=ATOM)
+        email_date = datetime.fromisoformat(when.replace("Z", "+00:00")) if when else None
+        content = entry.findtext("a:content", namespaces=ATOM) or ""
+        for href, inner in ANCHOR_RE.findall(content):
+            title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", inner))).strip()
+            if len(title) < 8 or title.lower() in skip_titles:
+                continue
+            url = unwrap_link(href)
+            if not pattern.search(url) or url in stories:
+                continue
+            m = NUM_DATE_RE.search(url)
+            date = (datetime(int(m[1]), int(m[2]), int(m[3]), 12, tzinfo=timezone.utc)
+                    if m else email_date)
+            stories[url] = {"url": url, "title": title, "date": date}
+    if not stories:
+        raise RuntimeError("found 0 stories in the newsletter feed")
+    print(f"  found {len(stories)} stories")
+
+    state_file = DATA / f"{slug}.json"
+    state = json.loads(state_file.read_text()) if state_file.exists() else {}
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    for s in stories.values():
+        rec = state.get(s["url"])
+        if rec is None:
+            rec = state[s["url"]] = {"url": s["url"], "first_seen": now.isoformat()}
+            print(f"  + new: {s['title']}")
+        rec["title"] = s["title"]
+        rec["date"] = (s["date"] or datetime.fromisoformat(rec["first_seen"])).isoformat()
+
+    items = sorted(state.values(), key=lambda r: r["date"], reverse=True)[:MAX_ITEMS]
+    keep = {i["url"] for i in items}
+    state = {u: r for u, r in state.items() if u in keep}
+    DATA.mkdir(exist_ok=True)
+    DOCS.mkdir(exist_ok=True)
+    state_file.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
+    (DOCS / f"{slug}.xml").write_text(build_rss(feed, items, f"{pages_base}/{slug}.xml"))
+    return "ok"
+
+
 def write_index(feeds: list[dict], pages_base: str) -> None:
     rows = "\n".join(
         f'<li><strong>{html.escape(f["title"])}</strong><br>'
@@ -284,7 +363,10 @@ def main() -> int:
     failures = []
     for feed in cfg["feed"]:
         try:
-            run_feed(feed, pages_base)
+            if feed.get("type") == "email":
+                run_email_feed(feed, pages_base)
+            else:
+                run_feed(feed, pages_base)
         except Exception as e:
             print(f"  ✗ FAILED: {e}")
             failures.append(f"{feed['slug']}: {e}")
