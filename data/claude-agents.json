@@ -215,6 +215,15 @@
     "title": "Build live dashboards and animate explainers with Claude",
     "url": "https://claude.com/resources/articles/dashboards-and-motion"
   },
+  "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+    "date": "2026-12-07T12:00:00+00:00",
+    "description": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+    "first_seen": "2026-12-07T22:43:31+00:00",
+    "image": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
+    "published": "2026-12-07",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+  },
   "https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents": {
     "date": "2026-09-30T12:00:00+00:00",
     "description": "How a Claude-powered buying agent now answers most inbound customers, and how that changed the way our sales team works",
