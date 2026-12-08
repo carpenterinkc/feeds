@@ -1,22 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/11/24/childrens-mercy-it-department-job-cuts.html": {
-    "date": "2026-11-24T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "More Children's Mercy staff will move to outside company",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/24/childrens-mercy-it-department-job-cuts.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/11/24/johnson-county-bridgforth-securities-fraud.html": {
-    "date": "2026-11-24T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "JoCo man gets prison time for securities fraud",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/24/johnson-county-bridgforth-securities-fraud.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/11/24/kansas-city-new-bank-branches-nbkc-arvest-mazuma.html": {
-    "date": "2026-11-24T12:00:00+00:00",
-    "first_seen": "2026-12-02T10:46:52+00:00",
-    "title": "Why 3 KC-area banks are branching out",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/24/kansas-city-new-bank-branches-nbkc-arvest-mazuma.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/11/25/expansion-hawaiian-bros-three-new-states.html": {
     "date": "2026-11-25T12:00:00+00:00",
     "first_seen": "2026-12-01T17:12:30+00:00",
@@ -34,12 +16,6 @@
     "first_seen": "2026-12-01T17:12:30+00:00",
     "title": "Balls Food will rebrand, refocus KCK grocery store",
     "url": "https://www.bizjournals.com/kansascity/news/2026/11/25/hen-house-el-mercardo-kck-sun-fresh-rebrand.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/11/25/umb-fund-services-maureen-quill-retiring-amy-small.html": {
-    "date": "2026-11-25T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "UMB Fund Services group will get new leader",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/25/umb-fund-services-maureen-quill-retiring-amy-small.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/11/29/resume-job-application-ghost-jobs-hiring-market.html": {
     "date": "2026-11-29T12:00:00+00:00",
@@ -164,7 +140,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/03/arborside-industrial-rezoning-fed-incentive-stack.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Lee's Summit OKs plan for 60-acre federal campus",
+    "title": "Lee's Summit council backs federal records project",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/arborside-industrial-rezoning-fed-incentive-stack.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/corbion-herboth-lenexa-food-ingredients-bunge.html": {
@@ -182,13 +158,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/03/mission-gateway-development-forclosure-rh-johnson.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Mission lines up redeveloper for Mission Gateway",
+    "title": "Mission starts lining up new developer for Mission Gateway",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/mission-gateway-development-forclosure-rh-johnson.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/olathe-halo-ridge-star-bond-joco-sports-authority.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "JoCo vote could put Olathe project at risk",
+    "title": "Vote jeopardizes Olathe entertainment district plans",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/olathe-halo-ridge-star-bond-joco-sports-authority.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/prism-real-estate-milwaukee-harbor-district.html": {
@@ -200,13 +176,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/03/royals-hallmark-demolition-stadium-crown-center.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Royals scout local small businesses for stadium work",
+    "title": "Royals scout small firms for Hallmark demolition",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/royals-hallmark-demolition-stadium-crown-center.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/terracon-acquires-millennium-consulting-engineers.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Terracon acquisition adds four offices in California",
+    "title": "Terracon makes second acquisition in a month",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/terracon-acquires-millennium-consulting-engineers.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/warren-buffett-charity-foundation-berkshire.html": {
@@ -254,20 +230,26 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/07/doordash-wing-drone-delivery-comes-to-kansas-city.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "McDonald's from heaven? DoorDash plans drone delivery in KC",
+    "title": "DoorDash plans drone delivery in Kansas City",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/doordash-wing-drone-delivery-comes-to-kansas-city.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/exact-partners-apartments-conversion-tif-lcra.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "KC agency backs office-to-apartments plan in Downtown",
+    "title": "Downtown building moves closer to apartment conversion",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/exact-partners-apartments-conversion-tif-lcra.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/heidi-gardner-buys-historic-theater-for-renovation.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "Heidi Gardner buys historic Rio Theatre in downtown OP",
+    "title": "Heidi Gardner buys Rio Theatre",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/heidi-gardner-buys-historic-theater-for-renovation.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/07/hiring-jobs-bls-home-health-care-ai-retail-cashier.html": {
+    "date": "2026-12-07T12:00:00+00:00",
+    "first_seen": "2026-12-08T19:49:36+00:00",
+    "title": "Need a job? Middle managers, health aides all the rage in this AI era",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/hiring-jobs-bls-home-health-care-ai-retail-cashier.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/interstate-assembly-systems-new-century-facility.html": {
     "date": "2026-12-07T12:00:00+00:00",
@@ -278,8 +260,26 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/07/landmark-structures-acquires-cst-industries.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "200-employee KC manufacturer sells to Texas firm",
+    "title": "130-year-old KC manufacturer will sell",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/landmark-structures-acquires-cst-industries.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html": {
+    "date": "2026-12-08T12:00:00+00:00",
+    "first_seen": "2026-12-08T19:49:36+00:00",
+    "title": "Edgerton may get 10-year data center ban",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html": {
+    "date": "2026-12-08T12:00:00+00:00",
+    "first_seen": "2026-12-08T19:49:36+00:00",
+    "title": "These KCI destinations need nonstops the most",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html": {
+    "date": "2026-12-08T12:00:00+00:00",
+    "first_seen": "2026-12-08T19:49:36+00:00",
+    "title": "Independence reluctantly clears hurdle for new data center",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html": {
     "date": "2026-12-07T16:20:13.685000+00:00",

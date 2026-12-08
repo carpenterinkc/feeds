@@ -6,7 +6,14 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 07:53:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 19:49:35 +0000</lastBuildDate>
+<item>
+<title>Workload Authorization Grant: an open standard for secure agent access</title>
+<link>https://claude.com/resources/articles/workload-authorization-grant</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/workload-authorization-grant</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/workload-authorization-grant"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>How Anthropic's engineers turn ideas into AI agents</title>
 <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
