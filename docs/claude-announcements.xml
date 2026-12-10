@@ -6,7 +6,14 @@
 <description>Product announcements from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-announcements.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:04:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:32:17 +0000</lastBuildDate>
+<item>
+<title>Find and build on artifacts your coworkers share</title>
+<link>https://claude.com/resources/articles/explore-artifacts</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/explore-artifacts/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/explore-artifacts"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
 <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>

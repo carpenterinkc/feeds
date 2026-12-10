@@ -1,16 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/11/30/associated-builders-contractors-kc-icenogle-ceo.html": {
-    "date": "2026-11-30T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "Construction group names new leader",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/30/associated-builders-contractors-kc-icenogle-ceo.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/11/30/essense-of-australia-ai-tools-bridal-retailers.html": {
-    "date": "2026-11-30T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "Essense marries AI, human touch for bridal gowns",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/11/30/essense-of-australia-ai-tools-bridal-retailers.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/01/holiday-party-hiring-job-market-2026.html": {
     "date": "2026-12-01T12:00:00+00:00",
     "first_seen": "2026-12-02T10:46:52+00:00",
@@ -34,24 +22,6 @@
     "first_seen": "2026-12-01T17:12:30+00:00",
     "title": "Garmin gift launches new Kansas aviation training facility",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/01/kansas-state-university-salina-donation-garmin-kao.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/01/koch-unit-selling-compass-minerals-stake.html": {
-    "date": "2026-12-01T12:00:00+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "Compass Minerals' top shareholder starts selling",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/01/koch-unit-selling-compass-minerals-stake.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/01/pawan-naidu-kcbj-commercial-real-estate-coverage.html": {
-    "date": "2026-12-01T12:00:00+00:00",
-    "first_seen": "2026-12-02T10:46:52+00:00",
-    "title": "Meet KCBJ's new commercial real estate reporter",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/01/pawan-naidu-kcbj-commercial-real-estate-coverage.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/01/small-business-grants-apply-december.html": {
-    "date": "2026-12-01T12:00:00+00:00",
-    "first_seen": "2026-12-03T12:55:41+00:00",
-    "title": "Small-business grants you can apply for this month",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/01/small-business-grants-apply-december.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/02/adrian-steel-kc-facility-consolidation.html": {
     "date": "2026-12-02T12:00:00+00:00",
@@ -188,13 +158,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/07/d-h-pace-names-jordan-burns-as-ceo.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "D.H. Pace gets first new CEO in 30 years",
+    "title": "Century-old KC company gets new CEO",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/d-h-pace-names-jordan-burns-as-ceo.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/doordash-wing-drone-delivery-comes-to-kansas-city.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "DoorDash drone delivery will launch in KC",
+    "title": "DoorDash plans to deliver manna from heaven in KC",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/doordash-wing-drone-delivery-comes-to-kansas-city.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/exact-partners-apartments-conversion-tif-lcra.html": {
@@ -206,7 +176,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/07/heidi-gardner-buys-historic-theater-for-renovation.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "Local celebrity buys historic OP theater",
+    "title": "Heidi Gardner buys, will renovate downtown OP theater",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/heidi-gardner-buys-historic-theater-for-renovation.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/hiring-jobs-bls-home-health-care-ai-retail-cashier.html": {
@@ -218,7 +188,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/07/interstate-assembly-systems-new-century-facility.html": {
     "date": "2026-12-07T12:00:00+00:00",
     "first_seen": "2026-12-07T22:43:34+00:00",
-    "title": "JoCo manufacturer closes, lays off workers",
+    "title": "JoCo manufacturer shuts down",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/07/interstate-assembly-systems-new-century-facility.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/07/landmark-structures-acquires-cst-industries.html": {
@@ -230,56 +200,86 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Baker Sterchi adds former KC prosecutor",
+    "title": "KC law firm hires former prosecutor",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "Edgerton residents will vote on data center moratorium",
+    "title": "Data centers could face 10-year ban in Edgerton",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "California city is KCI's most underserved market",
+    "title": "These destinations from KCI need more flight options",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Safety equipment company secures boost from data centers",
+    "title": "Data center boom propels NKC construction safety company",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "Independence reluctantly backs data center plan",
+    "title": "Independence City Council advances second data center",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/prairie-village-macys-redevelopment-hen-house.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Hen House nears opening at former PV Macy's site",
+    "title": "Former Macy's space will open as grocery store in January",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/prairie-village-macys-redevelopment-hen-house.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-10T07:32:22+00:00",
+    "title": "Amazon starts work on $50M fulfillment center in KCK",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/09/daniel-wilmot-baker-university-cfo-kc2026-finance.html": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-10T07:32:22+00:00",
+    "title": "KC2026's former top financial exec gets new job",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/daniel-wilmot-baker-university-cfo-kc2026-finance.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/09/hawthorn-bank-kansas-city-metro-advisory-board.html": {
     "date": "2026-12-09T12:00:00+00:00",
     "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Hawthorn Bank forms all-star advisory board",
+    "title": "Bank forms all-star advisory board to steer KC growth",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/hawthorn-bank-kansas-city-metro-advisory-board.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/09/kustom-entertainment-settlement-aegis-capital.html": {
     "date": "2026-12-09T12:00:00+00:00",
     "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Olathe company agrees to $2.5M settlement with investment bank",
+    "title": "Push for TFL acquisition spurs $2.5M settlement",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/kustom-entertainment-settlement-aegis-capital.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/09/mattel-adventure-park-destination-kck-bilbo-price.html": {
     "date": "2026-12-09T12:00:00+00:00",
     "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Destination KCK cost leaps to nearly $1B",
+    "title": "KCK entertainment district sees price tag approach $1B",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/mattel-adventure-park-destination-kck-bilbo-price.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/09/small-business-lending-2027-interest-rates-loans.html": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-10T07:32:22+00:00",
+    "title": "Businesses should prep for a tough lending environment in 2027",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/small-business-lending-2027-interest-rates-loans.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/09/swade-cannabis-dispensaries-grain-valley-liberty.html": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-10T07:32:22+00:00",
+    "title": "Why dispensary closed one KC-area store and opened another",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/swade-cannabis-dispensaries-grain-valley-liberty.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/09/west-bottoms-apartment-conversion-somera-road.html": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-10T07:32:22+00:00",
+    "title": "West Bottoms building may become 105 apartments",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/west-bottoms-apartment-conversion-somera-road.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html": {
     "date": "2026-12-07T16:20:13.685000+00:00",

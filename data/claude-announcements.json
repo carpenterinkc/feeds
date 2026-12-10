@@ -233,6 +233,15 @@
     "title": "Expanding Claude for Nonprofits",
     "url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits"
   },
+  "https://claude.com/resources/articles/explore-artifacts": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "description": "Explore helps your team find artifacts coworkers share and make their own version. It\u2019s in beta on web and desktop, with a public page for new ideas.",
+    "first_seen": "2026-12-10T07:32:16+00:00",
+    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+    "published": "2026-12-09",
+    "title": "Find and build on artifacts your coworkers share",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
   "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia": {
     "date": "2026-09-28T12:00:00+00:00",
     "description": "Anthropic has collaborated with NVIDIA to bring additional layers of security and control to the agent stack of its Open Agent Safety Platform.",

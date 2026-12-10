@@ -152,6 +152,15 @@
     "title": "Zero Trust for AI agents",
     "url": "https://claude.com/blog/zero-trust-for-ai-agents"
   },
+  "https://claude.com/resources/articles/async-tools": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "description": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+    "first_seen": "2026-12-10T07:32:17+00:00",
+    "image": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
+    "published": "2026-12-09",
+    "title": "Keep agents working while they wait for tools",
+    "url": "https://claude.com/resources/articles/async-tools"
+  },
   "https://claude.com/resources/articles/build-plugins-for-claude": {
     "date": "2026-09-25T12:00:00+00:00",
     "description": "Submit plugins to the Claude directory through a new directory submission portal. Package MCP connectors and Agent Skills, track your plugin through review, and see how it's used and found once it's live",
@@ -214,6 +223,15 @@
     "published": "2026-10-08",
     "title": "Build live dashboards and animate explainers with Claude",
     "url": "https://claude.com/resources/articles/dashboards-and-motion"
+  },
+  "https://claude.com/resources/articles/explore-artifacts": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "description": "Explore helps your team find artifacts coworkers share and make their own version. It\u2019s in beta on web and desktop, with a public page for new ideas.",
+    "first_seen": "2026-12-10T07:32:17+00:00",
+    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+    "published": "2026-12-09",
+    "title": "Find and build on artifacts your coworkers share",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
   },
   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
     "date": "2026-12-07T12:00:00+00:00",
