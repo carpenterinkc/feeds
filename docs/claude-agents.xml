@@ -6,20 +6,20 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 07:32:20 +0000</lastBuildDate>
-<item>
-<title>Find and build on artifacts your coworkers share</title>
-<link>https://claude.com/resources/articles/explore-artifacts</link>
-<guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/explore-artifacts/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/explore-artifacts"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
+<lastBuildDate>Fri, 11 Dec 2026 00:33:47 +0000</lastBuildDate>
 <item>
 <title>Keep agents working while they wait for tools</title>
 <link>https://claude.com/resources/articles/async-tools</link>
 <guid isPermaLink="true">https://claude.com/resources/articles/async-tools</guid>
 <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/async-tools/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/async-tools"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Find and build on artifacts your coworkers share</title>
+<link>https://claude.com/resources/articles/explore-artifacts</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/explore-artifacts/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/explore-artifacts"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Workload Authorization Grant: an open standard for secure agent access</title>
