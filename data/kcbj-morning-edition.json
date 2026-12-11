@@ -1,22 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/02/adrian-steel-kc-facility-consolidation.html": {
-    "date": "2026-12-02T12:00:00+00:00",
-    "first_seen": "2026-12-03T12:55:41+00:00",
-    "title": "Last open parcel at Hunt Midwest park lands tenant",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/02/adrian-steel-kc-facility-consolidation.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/02/centric-new-ceo-and-president.html": {
-    "date": "2026-12-02T12:00:00+00:00",
-    "first_seen": "2026-12-03T12:55:41+00:00",
-    "title": "KC general contractor names new CEO",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/02/centric-new-ceo-and-president.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/02/hidden-housing-costs-zillow-homeowners-insurance.html": {
-    "date": "2026-12-02T12:00:00+00:00",
-    "first_seen": "2026-12-03T12:55:41+00:00",
-    "title": "Hidden housing costs are rising fast in these cities",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/02/hidden-housing-costs-zillow-homeowners-insurance.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/03/arborside-industrial-rezoning-fed-incentive-stack.html": {
     "date": "2026-12-03T12:00:00+00:00",
     "first_seen": "2026-12-04T08:12:49+00:00",
@@ -64,12 +46,6 @@
     "first_seen": "2026-12-04T08:12:49+00:00",
     "title": "Terracon makes second acquisition in a month",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/terracon-acquires-millennium-consulting-engineers.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/03/warren-buffett-charity-foundation-berkshire.html": {
-    "date": "2026-12-03T12:00:00+00:00",
-    "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Warren Buffett left $160B to four foundations. Here's who benefits.",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/warren-buffett-charity-foundation-berkshire.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/04/20-to-know-advertising-vml-trozzolo-eag-mmgy-merge.html": {
     "date": "2026-12-04T12:00:00+00:00",
@@ -152,7 +128,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "KC law firm hires former prosecutor",
+    "title": "KC prosecutor joins law firm's civil defense team",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html": {
@@ -170,19 +146,19 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Data center work boosts NKC company's trench safety product",
+    "title": "Roofer's fall leads to $9M NKC safety company",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "Independence warily advances second data center",
+    "title": "Independence data center plan advances",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/patmos-independence-data-center.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/08/prairie-village-macys-redevelopment-hen-house.html": {
     "date": "2026-12-08T12:00:00+00:00",
     "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Hen House will open in former Macy's space in January",
+    "title": "Hen House sets opening in Prairie Village",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/prairie-village-macys-redevelopment-hen-house.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html": {
@@ -248,7 +224,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "Patterson Foundation gives $1M for rural health tech",
+    "title": "Digital Health KC gets $1M investment",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html": {
@@ -260,26 +236,44 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hr-block-stock-sales-redler-cohan-mends-sec.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "H&R Block exec, two board members sell $500K in stock",
+    "title": "Three H&R Block insiders sell $500K in stock",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/hr-block-stock-sales-redler-cohan-mends-sec.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/numerios-lambda-data-center-ai-factory-kci-tadmor.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC data center sells to international investor",
+    "title": "International investor buys KC data center",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/numerios-lambda-data-center-ai-factory-kci-tadmor.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC artist buys out partner, paints vision for company's growth",
+    "title": "KC artist buys out partner, paints vision for growth",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC developer hires real estate vet to lead new DC office",
+    "title": "VanTrust opens DC office",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/11/centric-wetzel-swanson-harrelson-hall-construction.html": {
+    "date": "2026-12-11T12:00:00+00:00",
+    "first_seen": "2026-12-11T15:40:57+00:00",
+    "title": "Centric co-founders 'get out of the way' for future",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/centric-wetzel-swanson-harrelson-hall-construction.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/11/las-vegas-raiders-loan-central-bank-kansas-city.html": {
+    "date": "2026-12-11T12:00:00+00:00",
+    "first_seen": "2026-12-11T15:40:57+00:00",
+    "title": "Why KC bank is involved in Raiders refinancing effort",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/las-vegas-raiders-loan-central-bank-kansas-city.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/11/nar-revenue-down-settlement-payouts-falling-dues.html": {
+    "date": "2026-12-11T12:00:00+00:00",
+    "first_seen": "2026-12-11T15:40:57+00:00",
+    "title": "NAR revenue weighed down by settlement payouts and falling dues",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/nar-revenue-down-settlement-payouts-falling-dues.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html": {
     "date": "2026-12-07T16:20:13.685000+00:00",
@@ -287,16 +281,22 @@
     "title": "KC highest-paid occupation tops $400,000",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html"
   },
+  "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
+    "date": "2026-12-11T14:38:36.109000+00:00",
+    "first_seen": "2026-12-11T15:40:57+00:00",
+    "title": "KC's boutique hotels average a 4.3-star rating",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html"
+  },
   "https://www.bizjournals.com/kansascity/research/lists/2026/commercial-property-managers-bres-newmark-zimmer.html": {
     "date": "2026-12-08T21:10:43.855000+00:00",
     "first_seen": "2026-12-04T16:59:01+00:00",
     "title": "Here are KC's top commercial property managers",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/commercial-property-managers-bres-newmark-zimmer.html"
   },
-  "https://www.bizjournals.com/kansascity/research/lists/2026/construction-projects-panasonic-lockton-google.html": {
-    "date": "2026-12-02T14:31:11.131000+00:00",
-    "first_seen": "2026-12-01T17:12:30+00:00",
-    "title": "These are KC's largest construction projects",
-    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/construction-projects-panasonic-lockton-google.html"
+  "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html": {
+    "date": "2026-12-11T14:38:36.109000+00:00",
+    "first_seen": "2026-12-11T15:40:57+00:00",
+    "title": "KC's largest hotels offer 14,000 units",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html"
   }
 }
