@@ -224,6 +224,15 @@
     "title": "Build live dashboards and animate explainers with Claude",
     "url": "https://claude.com/resources/articles/dashboards-and-motion"
   },
+  "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "description": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+    "first_seen": "2026-12-14T16:24:34+00:00",
+    "image": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og",
+    "published": "2026-12-14",
+    "title": "Don't let infrastructure slow down your agent build",
+    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+  },
   "https://claude.com/resources/articles/explore-artifacts": {
     "date": "2026-12-09T12:00:00+00:00",
     "description": "Explore helps your team find artifacts coworkers share and make their own version. It\u2019s in beta on web and desktop, with a public page for new ideas.",

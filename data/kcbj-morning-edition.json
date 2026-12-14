@@ -1,16 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/03/arborside-industrial-rezoning-fed-incentive-stack.html": {
-    "date": "2026-12-03T12:00:00+00:00",
-    "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "Lee's Summit council backs federal records project",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/arborside-industrial-rezoning-fed-incentive-stack.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/03/corbion-herboth-lenexa-food-ingredients-bunge.html": {
-    "date": "2026-12-03T12:00:00+00:00",
-    "first_seen": "2026-12-04T08:12:49+00:00",
-    "title": "North American HQ in Lenexa gets new leader",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/03/corbion-herboth-lenexa-food-ingredients-bunge.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/04/20-to-know-advertising-vml-trozzolo-eag-mmgy-merge.html": {
     "date": "2026-12-04T12:00:00+00:00",
     "first_seen": "2026-12-04T16:59:01+00:00",
@@ -28,12 +16,6 @@
     "first_seen": "2026-12-04T23:38:53+00:00",
     "title": "Massive De Soto data center scores incentives",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/04/digital-realty-de-soto-project-jayhawk-data-center.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/04/housing-gateway-hits-milestone.html": {
-    "date": "2026-12-04T12:00:00+00:00",
-    "first_seen": "2026-12-04T23:38:53+00:00",
-    "title": "KC homelessness initiative hits early milestones",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/04/housing-gateway-hits-milestone.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/05/fewer-new-apartments-delivered-construction-2026.html": {
     "date": "2026-12-05T12:00:00+00:00",
@@ -188,13 +170,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "Patterson Foundation gives $1M to KC Digital Health",
+    "title": "Foundation connects KC health IT firms with rural hospitals",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "For HNTB exec, managing is simply a problem to solve, like engineering",
+    "title": "HNTB exec takes engineer's approach to management",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hr-block-stock-sales-redler-cohan-mends-sec.html": {
@@ -206,25 +188,25 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/numerios-lambda-data-center-ai-factory-kci-tadmor.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC data center sells to international investor",
+    "title": "Highly scrutinized KC data center sells",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/numerios-lambda-data-center-ai-factory-kci-tadmor.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC artist buys out partner, paints vision for growth",
+    "title": "KC firm's designs are one of a kind; now, so is its ownership",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "VanTrust opens DC office",
+    "title": "VanTrust picks industry veteran to lead new D.C. office",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/11/bryan-cave-bob-hoffman-litigation-investigations.html": {
     "date": "2026-12-11T12:00:00+00:00",
     "first_seen": "2026-12-12T07:50:15+00:00",
-    "title": "Bryan Cave picks KC attorney to lead global practice",
+    "title": "KC attorney will lead Bryan Cave global litigation practice",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/bryan-cave-bob-hoffman-litigation-investigations.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/11/centric-wetzel-swanson-harrelson-hall-construction.html": {
@@ -236,13 +218,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/11/chiefs-stadium-hq-lease-terms.html": {
     "date": "2026-12-11T12:00:00+00:00",
     "first_seen": "2026-12-12T07:50:15+00:00",
-    "title": "What the Chiefs will pay for rent in Kansas",
+    "title": "Filing lists Chiefs' rent for new stadium",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/chiefs-stadium-hq-lease-terms.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/11/gardner-rezoning-industrial-development-spec-devo.html": {
     "date": "2026-12-11T12:00:00+00:00",
     "first_seen": "2026-12-12T07:50:15+00:00",
-    "title": "Gardner eyes land off I-35 for industrial use",
+    "title": "Gardner will rezone property, but for what?",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/gardner-rezoning-industrial-development-spec-devo.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/11/las-vegas-raiders-loan-central-bank-kansas-city.html": {
@@ -263,6 +245,24 @@
     "title": "Northland project swaps hotel, offices for apartments",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/oddo-development-northland-twin-creeks-apartments.html"
   },
+  "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "first_seen": "2026-12-14T16:24:36+00:00",
+    "title": "DFA plans big expansion of cheesy tourist draw",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/14/missouri-marijuana-executives-maturing-laws.html": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "first_seen": "2026-12-14T16:24:36+00:00",
+    "title": "Missouri cannabis market matures, but still like 'Wild West'",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/missouri-marijuana-executives-maturing-laws.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/14/prospectus-details-umb-el-dorado-savings-bank-deal.html": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "first_seen": "2026-12-14T16:24:36+00:00",
+    "title": "UMB's deal to buy California bank came together in weeks",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/prospectus-details-umb-el-dorado-savings-bank-deal.html"
+  },
   "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html": {
     "date": "2026-12-07T16:20:13.685000+00:00",
     "first_seen": "2026-12-04T16:59:01+00:00",
@@ -270,9 +270,9 @@
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/100-highest-paid-occupations.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
-    "date": "2026-12-11T21:10:40.533000+00:00",
+    "date": "2026-12-14T14:30:57.959000+00:00",
     "first_seen": "2026-12-11T15:40:57+00:00",
-    "title": "KC's boutique hotels average a 4.3-star rating",
+    "title": "Take a look around KC's boutique hotels",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/commercial-property-managers-bres-newmark-zimmer.html": {
@@ -294,9 +294,9 @@
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/employee-owned-businesses-burns-mcdonnell-hntb.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html": {
-    "date": "2026-12-11T21:10:40.533000+00:00",
+    "date": "2026-12-14T14:30:57.959000+00:00",
     "first_seen": "2026-12-11T15:40:57+00:00",
-    "title": "KC's largest hotels offer 14,000 units",
+    "title": "Area's largest hotel has 970 rooms",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html"
   }
 }
