@@ -305,6 +305,15 @@
     "title": "Your apps can now open in Claude, and Claude can work in them",
     "url": "https://claude.com/resources/articles/interactive-connectors-full-tool"
   },
+  "https://claude.com/resources/articles/introducing-reseller-program": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "description": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
+    "first_seen": "2026-12-15T12:52:50+00:00",
+    "image": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
+    "published": "2026-12-14",
+    "title": "Introducing the reseller program for the Claude Partner Network",
+    "url": "https://claude.com/resources/articles/introducing-reseller-program"
+  },
   "https://claude.com/resources/articles/message-threads": {
     "date": "2026-11-02T12:00:00+00:00",
     "description": "New in the Messages API, send your conversation once, and the API receives only what\u2019s new with every turn.",

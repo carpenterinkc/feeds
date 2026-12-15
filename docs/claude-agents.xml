@@ -6,13 +6,20 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:24:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:52:51 +0000</lastBuildDate>
 <item>
 <title>Don't let infrastructure slow down your agent build</title>
 <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
 <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Introducing the reseller program for the Claude Partner Network</title>
+<link>https://claude.com/resources/articles/introducing-reseller-program</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/introducing-reseller-program</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Anthropic&amp;#x27;s dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/introducing-reseller-program"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Keep agents working while they wait for tools</title>

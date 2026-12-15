@@ -6,7 +6,14 @@
 <description>Product announcements from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-announcements.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:24:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:52:49 +0000</lastBuildDate>
+<item>
+<title>Introducing the reseller program for the Claude Partner Network</title>
+<link>https://claude.com/resources/articles/introducing-reseller-program</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/introducing-reseller-program</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Anthropic&amp;#x27;s dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/introducing-reseller-program"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Find and build on artifacts your coworkers share</title>
 <link>https://claude.com/resources/articles/explore-artifacts</link>
