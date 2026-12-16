@@ -1,28 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html": {
-    "date": "2026-12-08T12:00:00+00:00",
-    "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Baker Sterchi hires former KC prosecutor",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/baker-sterchi-caleb-scarborough-attorney-hire.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html": {
-    "date": "2026-12-08T12:00:00+00:00",
-    "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "JoCo city may enact data center moratorium",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/edgerton-data-center-development-battery-storage.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html": {
-    "date": "2026-12-08T12:00:00+00:00",
-    "first_seen": "2026-12-08T19:49:36+00:00",
-    "title": "These KCI destinations need nonstops the most",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/kci-underserved-destinations-2026.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html": {
-    "date": "2026-12-08T12:00:00+00:00",
-    "first_seen": "2026-12-09T04:21:26+00:00",
-    "title": "Roofer's fall leads to $9M NKC safety company",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/08/leading-edge-safety-roof-falls-data-centers-trench.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html": {
     "date": "2026-12-09T12:00:00+00:00",
     "first_seen": "2026-12-10T07:32:22+00:00",
@@ -98,7 +74,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "HNTB exec puts an engineering lens on management",
+    "title": "HNTB exec rises from intern to leader of four-state region",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hr-block-stock-sales-redler-cohan-mends-sec.html": {
@@ -200,49 +176,49 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/14/renner-87-apartment-retail-lenexa-city-center-435.html": {
     "date": "2026-12-14T12:00:00+00:00",
     "first_seen": "2026-12-15T12:52:53+00:00",
-    "title": "Developer wants more time for Lenexa apartment project",
+    "title": "Builder at stalled Lenexa site seeks extension",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/renner-87-apartment-retail-lenexa-city-center-435.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/awg-hires-koch-interim-ceo.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "CEO resigns from $12B-revenue area company",
+    "title": "AWG will need to restock the CEO position",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/awg-hires-koch-interim-ceo.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/burns-mcdonnell-retirements-baker-fischer-mollman.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "Burns & Mac COO, two other C-suite execs will retire",
+    "title": "Burns & McDonnell announces that 3 C-suite execs will retire",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/burns-mcdonnell-retirements-baker-fischer-mollman.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/je-dunn-form-theodore-roosevelt-library.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "How JE Dunn mimicked the North Dakota prairie",
+    "title": "How JE Dunn made a building mimic the surrounding prairie",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/je-dunn-form-theodore-roosevelt-library.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/november-report-home-sales-kc-area.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "KC housing market takes a dive in November",
+    "title": "KC home sales drop 11.6% in November",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/november-report-home-sales-kc-area.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/oak-park-mall-redevelopment-zoning-hotel-apartment.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "Oak Park Mall overhaul gets zoning approval",
+    "title": "OP planners back adding apartments at Oak Park Mall",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/oak-park-mall-redevelopment-zoning-hotel-apartment.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/royals-downtown-stadium-missouri-tax-credit.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "Royals stadium plan scores $50M from state",
+    "title": "Missouri pledges $50M for Royals stadium",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/royals-downtown-stadium-missouri-tax-credit.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/shield-casework-president-rob-bensman-hopkins.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "Employee-owned manufacturer hires president",
+    "title": "KCK manufacturer gets new leader",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/shield-casework-president-rob-bensman-hopkins.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/six-figure-jobs-pay-surge-ai-payscale.html": {
@@ -251,22 +227,52 @@
     "title": "These six-figure jobs are seeing a pay surge",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/six-figure-jobs-pay-surge-ai-payscale.html"
   },
+  "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T23:25:02+00:00",
+    "title": "CBRE recruits new KC market leader from rival",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html"
+  },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Kansas City construction firm promotes six",
+    "title": "KC employee-owned contractor promotes six to VP roles",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Hawthorne Plaza adds a trio of tenants",
+    "title": "Leawood retail center adds tenants",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T23:25:02+00:00",
+    "title": "A year of upheaval puts billable hours in the spotlight for law firms",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T23:25:02+00:00",
+    "title": "KC bagel shop plans to add Leawood location",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T23:25:02+00:00",
+    "title": "De Soto may add $612M battery storage project",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T23:25:02+00:00",
+    "title": "New KC CRE firm's goal: Get big by staying small",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "KC barbecue restaurant adds 1,000 square feet and patio",
+    "title": "Northland BBQ restaurant plans expansion",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
@@ -274,12 +280,6 @@
     "first_seen": "2026-12-11T15:40:57+00:00",
     "title": "KC's boutique hotels average a 4.3-star rating",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html"
-  },
-  "https://www.bizjournals.com/kansascity/research/lists/2026/commercial-property-managers-bres-newmark-zimmer.html": {
-    "date": "2026-12-08T21:10:43.855000+00:00",
-    "first_seen": "2026-12-04T16:59:01+00:00",
-    "title": "Here are KC's top commercial property managers",
-    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/commercial-property-managers-bres-newmark-zimmer.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/construction-projects-panasonic-lockton-google.html": {
     "date": "2026-12-11T18:01:35.484000+00:00",

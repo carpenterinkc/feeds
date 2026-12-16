@@ -341,6 +341,15 @@
     "title": "Make long-running agents faster with message threads",
     "url": "https://claude.com/resources/articles/message-threads"
   },
+  "https://claude.com/resources/articles/rss.xml": {
+    "date": "2026-12-16T23:24:53+00:00",
+    "description": "",
+    "first_seen": "2026-12-16T23:24:53+00:00",
+    "image": "",
+    "published": "",
+    "title": "RSS feed",
+    "url": "https://claude.com/resources/articles/rss.xml"
+  },
   "https://claude.com/resources/articles/salesforce-in-claude": {
     "date": "2026-09-15T12:00:00+00:00",
     "description": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",

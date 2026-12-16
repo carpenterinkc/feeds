@@ -206,6 +206,15 @@
     "title": "Introducing Claude Duet",
     "url": "https://claude.com/resources/articles/claude-duet"
   },
+  "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+    "date": "2026-12-02T12:00:00+00:00",
+    "description": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
+    "first_seen": "2026-12-16T23:24:55+00:00",
+    "image": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og",
+    "published": "2026-12-02",
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+  },
   "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides": {
     "date": "2026-10-06T12:00:00+00:00",
     "description": "With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.",
@@ -322,6 +331,33 @@
     "published": "2026-11-02",
     "title": "Make long-running agents faster with message threads",
     "url": "https://claude.com/resources/articles/message-threads"
+  },
+  "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+    "date": "2026-12-02T12:00:00+00:00",
+    "description": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
+    "first_seen": "2026-12-16T23:24:55+00:00",
+    "image": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
+    "published": "2026-12-02",
+    "title": "New ways to build with Claude on AWS",
+    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+  },
+  "https://claude.com/resources/articles/rss.xml": {
+    "date": "2026-12-16T23:24:55+00:00",
+    "description": "",
+    "first_seen": "2026-12-16T23:24:55+00:00",
+    "image": "",
+    "published": "",
+    "title": "RSS feed",
+    "url": "https://claude.com/resources/articles/rss.xml"
+  },
+  "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
+    "date": "2026-11-12T12:00:00+00:00",
+    "description": "Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that\u2019s in your own cloud or on-premise.",
+    "first_seen": "2026-12-16T23:24:55+00:00",
+    "image": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+    "published": "2026-11-12",
+    "title": "Operate Claude Managed Agents inside your security perimeter",
+    "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents"
   },
   "https://claude.com/resources/articles/sheets-whiteboards-data": {
     "date": "2026-11-10T12:00:00+00:00",

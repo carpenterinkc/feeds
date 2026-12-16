@@ -6,7 +6,14 @@
 <description>Product announcements from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-announcements.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 17:05:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:24:54 +0000</lastBuildDate>
+<item>
+<title>RSS feed</title>
+<link>https://claude.com/resources/articles/rss.xml</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/rss.xml</guid>
+<pubDate>Wed, 16 Dec 2026 23:24:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://claude.com/resources/articles/rss.xml"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Introducing the reseller program for the Claude Partner Network</title>
 <link>https://claude.com/resources/articles/introducing-reseller-program</link>

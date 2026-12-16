@@ -6,7 +6,14 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 17:05:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:25:00 +0000</lastBuildDate>
+<item>
+<title>RSS feed</title>
+<link>https://claude.com/resources/articles/rss.xml</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/rss.xml</guid>
+<pubDate>Wed, 16 Dec 2026 23:24:55 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://claude.com/resources/articles/rss.xml"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Don't let infrastructure slow down your agent build</title>
 <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
@@ -50,6 +57,20 @@
 <description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>New ways to build with Claude on AWS</title>
+<link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+<link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>MCP servers can now ship skills, run tasks, and more with Claude</title>
 <link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
 <guid isPermaLink="true">https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</guid>
@@ -69,6 +90,13 @@
 <guid isPermaLink="true">https://claude.com/resources/articles/building-always-on-agents</guid>
 <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/building-always-on-agents"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Operate Claude Managed Agents inside your security perimeter</title>
+<link>https://claude.com/resources/articles/self-hosted-claude-managed-agents</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/self-hosted-claude-managed-agents</guid>
+<pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/self-hosted-claude-managed-agents"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>How Curative is building a national provider network with agents on Claude</title>
