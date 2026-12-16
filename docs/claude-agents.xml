@@ -6,7 +6,7 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:09:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:05:05 +0000</lastBuildDate>
 <item>
 <title>Don't let infrastructure slow down your agent build</title>
 <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
