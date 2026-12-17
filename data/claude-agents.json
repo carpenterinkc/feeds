@@ -377,6 +377,15 @@
     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
   },
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+    "first_seen": "2026-12-17T20:41:34+00:00",
+    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+    "published": "2026-12-17",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
   "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build": {
     "date": "2026-10-06T12:00:00+00:00",
     "description": "A year of the Claude Team plan, API credits, special offers on tools that help with running an AI-native company, and more.",

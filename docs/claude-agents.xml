@@ -6,7 +6,14 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:29:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:41:35 +0000</lastBuildDate>
+<item>
+<title>Talk instead of type with Claude in more apps and languages</title>
+<link>https://claude.com/resources/articles/talk-instead-of-type</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/talk-instead-of-type"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>RSS feed</title>
 <link>https://claude.com/resources/articles/rss.xml</link>

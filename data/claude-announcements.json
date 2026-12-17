@@ -377,6 +377,15 @@
     "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
     "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
   },
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "description": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+    "first_seen": "2026-12-17T20:41:33+00:00",
+    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+    "published": "2026-12-17",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
   "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai": {
     "date": "2026-10-13T12:00:00+00:00",
     "description": "The importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.",
