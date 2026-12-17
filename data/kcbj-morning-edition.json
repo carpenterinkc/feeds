@@ -17,30 +17,6 @@
     "title": "The EEOC is eliminating a reporting requirement",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/eeoc-discrimination-disparate-impact-mandate-2027.html"
   },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/genz-burnout-millennial-retention-ai-manager-2027.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "Companies are facing a record staff burnout problem",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/genz-burnout-millennial-retention-ai-manager-2027.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/hawthorn-bank-kansas-city-metro-advisory-board.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Hawthorn Bank forms all-star advisory board",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/hawthorn-bank-kansas-city-metro-advisory-board.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/kustom-entertainment-settlement-aegis-capital.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Kustom hopes $2.5M settlement punches its ticket for TFL deal",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/kustom-entertainment-settlement-aegis-capital.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/mattel-adventure-park-destination-kck-bilbo-price.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-09T18:04:04+00:00",
-    "title": "Destination KCK now will cost nearly $1B",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/mattel-adventure-park-destination-kck-bilbo-price.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
@@ -50,7 +26,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "HNTB exec rises from intern to four-state boss",
+    "title": "HNTB exec: Like engineering, managing is problem solving",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/hntb-cameron-mcgown-engineering-central-states.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/hr-block-stock-sales-redler-cohan-mends-sec.html": {
@@ -116,13 +92,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/11/oddo-development-northland-twin-creeks-apartments.html": {
     "date": "2026-12-11T12:00:00+00:00",
     "first_seen": "2026-12-12T07:50:15+00:00",
-    "title": "Market spurs Northland project's switch to apartments",
+    "title": "Northland project swaps hotel, offices for apartments",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/11/oddo-development-northland-twin-creeks-apartments.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html": {
     "date": "2026-12-14T12:00:00+00:00",
     "first_seen": "2026-12-14T16:24:36+00:00",
-    "title": "DFA will expand tourist stop that already lures 1M a year",
+    "title": "DFA plans big expansion of cheesy tourist draw",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/14/fifa-world-cup-tracey-whelpley-kc2026-development.html": {
@@ -170,7 +146,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/15/je-dunn-form-theodore-roosevelt-library.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
-    "title": "How does a building mirror surrounding landscape? Ask JE Dunn",
+    "title": "JE Dunn makes Roosevelt library mirror surrounding prairie",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/15/je-dunn-form-theodore-roosevelt-library.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/november-report-home-sales-kc-area.html": {
@@ -206,7 +182,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "CBRE hires new KC market leader",
+    "title": "KC exec leaves Cushman to lead CBRE",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html": {
@@ -218,7 +194,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Busy Leawood retail intersection adds tenants",
+    "title": "Hawthorne Plaza bags new tenants",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html": {
@@ -230,25 +206,25 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "KC bagel shop plans second area location",
+    "title": "Luca Bagel will open location on Kansas side",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "De Soto weighs $612M power-boosting project",
+    "title": "De Soto weighs battery project that would boost power grid",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "Entrepreneur launches KC property management business",
+    "title": "New KC property management firm targets individual owners",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "KC barbecue restaurant orders up more space",
+    "title": "Northland BBQ restaurant plans expansion",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/trophy-office-demand-spillover-tier2-build-to-suit.html": {
@@ -260,19 +236,43 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Ace acquires three hardware stores",
+    "title": "Ace acquires hardware stores in Pacific Northwest",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/17/capstone-awards-2027-nomination-deadline-nears.html": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "first_seen": "2026-12-17T23:52:54+00:00",
+    "title": "Nomination deadline nears for 2027 Capstone Awards",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/capstone-awards-2027-nomination-deadline-nears.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/clarkson-construction-interstate-670-70-blunt-park.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "KC builder juggles two giant projects: I-670 and I-70",
+    "title": "I-70 and I-670 projects keep this KC company hopping",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/clarkson-construction-interstate-670-70-blunt-park.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/17/cybercrime-2027-playbook.html": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "first_seen": "2026-12-17T23:52:54+00:00",
+    "title": "Cybercrime is on the rise \u2014 here's how to stay ahead in 2027",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/cybercrime-2027-playbook.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/17/habitat-for-humanity-workforce-center-volunteer.html": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "first_seen": "2026-12-17T23:52:54+00:00",
+    "title": "Habitat for Humanity pitches Lenexa training center",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/habitat-for-humanity-workforce-center-volunteer.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/17/kustom-entertainment-tickets-for-less-acquisition.html": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "first_seen": "2026-12-17T23:52:54+00:00",
+    "title": "Kustom may miss key deadline in TFL deal",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/kustom-entertainment-tickets-for-less-acquisition.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Audit: Northland district collected excess sales taxes",
+    "title": "Audit: Northland district over-collected sales taxes",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
