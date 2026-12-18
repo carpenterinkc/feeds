@@ -1,22 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-10T07:32:22+00:00",
-    "title": "Amazon starts work on $50M fulfillment center in KCK",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/amazon-fulfilment-rapid-delivery-construction-kck.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/daniel-wilmot-baker-university-cfo-kc2026-finance.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-10T07:32:22+00:00",
-    "title": "KC financial exec trades soccer pitch for college campus",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/daniel-wilmot-baker-university-cfo-kc2026-finance.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/09/eeoc-discrimination-disparate-impact-mandate-2027.html": {
-    "date": "2026-12-09T12:00:00+00:00",
-    "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "The EEOC is eliminating a reporting requirement",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/09/eeoc-discrimination-disparate-impact-mandate-2027.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/10/digital-health-kc-patterson-family-foundation.html": {
     "date": "2026-12-10T12:00:00+00:00",
     "first_seen": "2026-12-11T00:33:50+00:00",
@@ -40,18 +22,6 @@
     "first_seen": "2026-12-11T00:33:50+00:00",
     "title": "Northland data center sells",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/numerios-lambda-data-center-ai-factory-kci-tadmor.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html": {
-    "date": "2026-12-10T12:00:00+00:00",
-    "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "KC firm's designs are one of a kind; now, so is its ownership",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/porter-teleo-kelly-porter-sole-owner-growth.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html": {
-    "date": "2026-12-10T12:00:00+00:00",
-    "first_seen": "2026-12-11T00:33:50+00:00",
-    "title": "VanTrust picks industry veteran to lead new D.C. office",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/10/toby-millman-vantrust-real-estate-dc.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/11/bryan-cave-bob-hoffman-litigation-investigations.html": {
     "date": "2026-12-11T12:00:00+00:00",
@@ -182,19 +152,19 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "KC exec leaves Cushman to lead CBRE",
+    "title": "CBRE recruits new KC market leader from rival",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Garney promotes six to VP",
+    "title": "Kansas City construction firm promotes six",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Hawthorne Plaza bags new tenants",
+    "title": "Hawthorne Plaza adds a trio of tenants",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html": {
@@ -206,25 +176,25 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "Luca Bagel will open location on Kansas side",
+    "title": "Jersey-style bagel shop will expand to Leawood",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "De Soto weighs battery project that would boost power grid",
+    "title": "$612M battery storage project aims for De Soto site",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "New KC property management firm targets individual owners",
+    "title": "New KC CRE firm's goal: Get big by staying small",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/property-management-brent-voepel-fredrick-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Northland BBQ restaurant plans expansion",
+    "title": "KC barbecue restaurant adds 1,000 square feet and patio",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/scotts-kitchen-embarks-on-biggest-expansion-yet.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/trophy-office-demand-spillover-tier2-build-to-suit.html": {
@@ -236,7 +206,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Ace acquires hardware stores in Pacific Northwest",
+    "title": "Ace buys three Washington hardware stores",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/capstone-awards-2027-nomination-deadline-nears.html": {
@@ -248,7 +218,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/17/clarkson-construction-interstate-670-70-blunt-park.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "I-70 and I-670 projects keep this KC company hopping",
+    "title": "KC builder juggles I-670 and I-70 projects \u2014 and is ready for more",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/clarkson-construction-interstate-670-70-blunt-park.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/cybercrime-2027-playbook.html": {
@@ -260,20 +230,32 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/17/habitat-for-humanity-workforce-center-volunteer.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T23:52:54+00:00",
-    "title": "Habitat for Humanity pitches Lenexa training center",
+    "title": "Habitat for Humanity wants to build worker skills in Lenexa",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/habitat-for-humanity-workforce-center-volunteer.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/kustom-entertainment-tickets-for-less-acquisition.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T23:52:54+00:00",
-    "title": "Kustom may miss key deadline in TFL deal",
+    "title": "Kustom likely will miss deadline for TFL deal",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/kustom-entertainment-tickets-for-less-acquisition.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Audit: Northland district over-collected sales taxes",
+    "title": "Northland district collected $690K in excess sales taxes",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html": {
+    "date": "2026-12-18T12:00:00+00:00",
+    "first_seen": "2026-12-18T15:26:39+00:00",
+    "title": "Prominent KC architecture firm trades CEO for managing directors",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/18/chiefs-kck-stadium-move-star-bonds-populous-olathe.html": {
+    "date": "2026-12-18T12:00:00+00:00",
+    "first_seen": "2026-12-18T15:26:39+00:00",
+    "title": "Chiefs' move to KCK: What we know (so far)",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/chiefs-kck-stadium-move-star-bonds-populous-olathe.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
     "date": "2026-12-14T16:59:02.381000+00:00",
@@ -293,10 +275,28 @@
     "title": "KC's top employee-owned companies hit $24.5B in revenue",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/employee-owned-businesses-burns-mcdonnell-hntb.html"
   },
+  "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html": {
+    "date": "2026-12-18T14:30:54.524000+00:00",
+    "first_seen": "2026-12-18T15:26:39+00:00",
+    "title": "6 area executive search firms fill 70 C-level jobs",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html"
+  },
   "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html": {
     "date": "2026-12-15T14:31:31.964000+00:00",
     "first_seen": "2026-12-11T15:40:57+00:00",
     "title": "Area's largest hotel has 970 rooms",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/hotels-marriott-loews-westin-sheraton-plaza-gillon.html"
+  },
+  "https://www.bizjournals.com/kansascity/research/lists/2026/sba-loan-approvals-q3-communityamerica-small-biz.html": {
+    "date": "2026-12-18T14:30:54.524000+00:00",
+    "first_seen": "2026-12-18T15:26:39+00:00",
+    "title": "23 KC businesses land $48M-plus in Q3 SBA loans",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/sba-loan-approvals-q3-communityamerica-small-biz.html"
+  },
+  "https://www.bizjournals.com/kansascity/research/lists/2026/staffing-firms-placements-ecco-select-aerotek.html": {
+    "date": "2026-12-18T14:30:54.524000+00:00",
+    "first_seen": "2026-12-18T15:26:39+00:00",
+    "title": "24 KC staffing firms make 17,000-plus placements",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/staffing-firms-placements-ecco-select-aerotek.html"
   }
 }

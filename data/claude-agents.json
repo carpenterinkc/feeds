@@ -332,6 +332,15 @@
     "title": "Make long-running agents faster with message threads",
     "url": "https://claude.com/resources/articles/message-threads"
   },
+  "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+    "date": "2026-12-18T12:00:00+00:00",
+    "description": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+    "first_seen": "2026-12-18T15:26:35+00:00",
+    "image": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
+    "published": "2026-12-18",
+    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+  },
   "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
     "date": "2026-12-02T12:00:00+00:00",
     "description": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
