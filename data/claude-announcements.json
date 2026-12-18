@@ -359,6 +359,15 @@
     "title": "Bringing Salesforce into Claude",
     "url": "https://claude.com/resources/articles/salesforce-in-claude"
   },
+  "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+    "date": "2026-12-18T12:00:00+00:00",
+    "description": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+    "first_seen": "2026-12-18T19:54:39+00:00",
+    "image": "https://assets.claude.com/33ca8eb9d7ffd361248245df8bc037e85461a0ed.png?w=1200&h=630&fit=crop",
+    "published": "2026-12-18",
+    "title": "Seven security projects for defenders to start now",
+    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+  },
   "https://claude.com/resources/articles/sheets-whiteboards-data": {
     "date": "2026-11-10T12:00:00+00:00",
     "description": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",

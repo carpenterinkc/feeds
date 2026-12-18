@@ -6,13 +6,20 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:26:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 19:54:42 +0000</lastBuildDate>
 <item>
 <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
 <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
 <guid isPermaLink="true">https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;img src="https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/morgan-stanley-works-with-claude"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Seven security projects for defenders to start now</title>
+<link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+<guid isPermaLink="true">https://claude.com/resources/articles/seven-security-projects-defenders-start-now</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://assets.claude.com/33ca8eb9d7ffd361248245df8bc037e85461a0ed.png?w=1200&amp;amp;h=630&amp;amp;fit=crop" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.com/resources/articles/seven-security-projects-defenders-start-now"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Talk instead of type with Claude in more apps and languages</title>
