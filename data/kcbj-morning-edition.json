@@ -1,28 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html": {
-    "date": "2026-12-14T12:00:00+00:00",
-    "first_seen": "2026-12-14T16:24:36+00:00",
-    "title": "DFA plans big expansion of Utah tourist attraction",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/dfa-expansion-of-the-creamery-beaver-utah.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/14/fifa-world-cup-tracey-whelpley-kc2026-development.html": {
-    "date": "2026-12-14T12:00:00+00:00",
-    "first_seen": "2026-12-15T12:52:53+00:00",
-    "title": "World Cup offers playbook for future, KC2026 exec says",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/fifa-world-cup-tracey-whelpley-kc2026-development.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/14/missouri-marijuana-executives-maturing-laws.html": {
-    "date": "2026-12-14T12:00:00+00:00",
-    "first_seen": "2026-12-14T16:24:36+00:00",
-    "title": "Missouri cannabis market maturing, but still like 'Wild West'",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/missouri-marijuana-executives-maturing-laws.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/14/owens-corning-hunt-midwest-northalnd-industrial.html": {
-    "date": "2026-12-14T12:00:00+00:00",
-    "first_seen": "2026-12-15T12:52:53+00:00",
-    "title": "Fortune 500 manufacturer lands massive Northland lease",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/14/owens-corning-hunt-midwest-northalnd-industrial.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/15/awg-hires-koch-interim-ceo.html": {
     "date": "2026-12-15T12:00:00+00:00",
     "first_seen": "2026-12-16T06:09:39+00:00",
@@ -74,7 +50,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html": {
     "date": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "CRE brokerage recruits new KC leader from rival",
+    "title": "CBRE finds new KC market leader at Cushman",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html": {
@@ -188,7 +164,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/18/limestone-de-soto-housing-grocery-retail-grata.html": {
     "date": "2026-12-18T12:00:00+00:00",
     "first_seen": "2026-12-18T23:12:51+00:00",
-    "title": "Revised De Soto plan adds apartments, grocery store",
+    "title": "De Soto may add grocery store off K-10",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/limestone-de-soto-housing-grocery-retail-grata.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/18/springline-josh-beck-gina-james-managing-partner.html": {
@@ -200,7 +176,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/21/chiefs-land-sales-olathe-kck-stadium-hunt-manica.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
-    "title": "Chiefs close land purchases for new stadium, HQ",
+    "title": "Chiefs finalize land deals in KCK, Olathe",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/chiefs-land-sales-olathe-kck-stadium-hunt-manica.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/health-insurance-costs-benefits-2027-glp-premium.html": {
@@ -212,68 +188,92 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/21/heart-to-heart-international-ceo-ritsema-anderson.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T15:03:36+00:00",
-    "title": "Heart to Heart International hires UN exec as CEO",
+    "title": "Heart to Heart finds next CEO at the UN",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/heart-to-heart-international-ceo-ritsema-anderson.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/hy-vee-price-chopper-mckeevers-grocery-stores.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
-    "title": "Acquisition will give Hy-Vee 31 KC-area stores",
+    "title": "Hy-Vee acquisition bulks up KC presence",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/hy-vee-price-chopper-mckeevers-grocery-stores.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/kansas-city-northland-holiday-inn-foreclosure.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T15:03:36+00:00",
-    "title": "Northland hotel faces foreclosure risk after value plunges",
+    "title": "Northland Holiday Inn faces possible foreclosure",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/kansas-city-northland-holiday-inn-foreclosure.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/kustom-entertainment-tfl-acquisition-extension.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T15:03:36+00:00",
-    "title": "Kustom gets rain check on Tickets For Less deal",
+    "title": "Kustom, Tickets For Less delay $147M deal",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/kustom-entertainment-tfl-acquisition-extension.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/mcdowell-rice-smith-buchanan-pete-smith-closed.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
-    "title": "79-year-old law firm closes; lawyers scatter",
+    "title": "Law firm McDowell Rice shuts down",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/mcdowell-rice-smith-buchanan-pete-smith-closed.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/mcelroys-contractor-kansas-city-expansion.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
-    "title": "Family owned contractors expand to KC area",
+    "title": "Kansas contractors expand into Lenexa",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/mcelroys-contractor-kansas-city-expansion.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/umb-financial-jumps-russell-1000-index-footprint.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T15:03:36+00:00",
-    "title": "Kansas City bank joins Russell 1000 Index",
+    "title": "Market value puts UMB on large-cap stock index",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/umb-financial-jumps-russell-1000-index-footprint.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/22/ai-noncompete-employee-trade-secrets.html": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "first_seen": "2026-12-22T22:26:01+00:00",
+    "title": "AI creates new trade-secret threats for employees who leave",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/ai-noncompete-employee-trade-secrets.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/22/brookside-shops-tenant-solidcore-vitamin-shoppe.html": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "first_seen": "2026-12-22T22:26:01+00:00",
+    "title": "Brookside Shops land new tenant",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/brookside-shops-tenant-solidcore-vitamin-shoppe.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/busey-bank-zach-fee-president-regional-banking.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T17:39:36+00:00",
-    "title": "Busey Bank hires UMB veteran for regional president role",
+    "title": "UMB vet will be Busey's regional leader",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/busey-bank-zach-fee-president-regional-banking.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/22/edward-rose-sons-shawnee-apartment-townhomes-k7.html": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "first_seen": "2026-12-22T22:26:01+00:00",
+    "title": "Shawnee greenlights plan for 470 rental units off K-7",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/edward-rose-sons-shawnee-apartment-townhomes-k7.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/22/lockton-trade-ecrets-lawsuit-howden-gary-giulietti.html": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "first_seen": "2026-12-22T22:26:01+00:00",
+    "title": "Lockton suit: Former execs stole trade secrets",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/lockton-trade-ecrets-lawsuit-howden-gary-giulietti.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/maxim-golf-kansas-city-desert-lakes-golf-course.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T17:39:36+00:00",
-    "title": "Kansas City golf firm lands first New Mexico course",
+    "title": "KC-area golf firm tees up first New Mexico course",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/maxim-golf-kansas-city-desert-lakes-golf-course.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/nelson-mullins-shook-hardy-chris-cotton-kc-office.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T17:39:36+00:00",
-    "title": "National firm hires Shook lawyers to start KC office",
+    "title": "Billion-dollar law firm's new KC office takes full floor in tower",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/nelson-mullins-shook-hardy-chris-cotton-kc-office.html"
   },
-  "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html": {
-    "date": "2026-12-14T16:59:02.381000+00:00",
-    "first_seen": "2026-12-11T15:40:57+00:00",
-    "title": "KC's boutique hotels average a 4.3-star rating",
-    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/boutique-hotels-tripadvisor-meadowbrook-cascade.html"
+  "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "first_seen": "2026-12-22T22:26:01+00:00",
+    "title": "Liberty industrial portfolio sells for $90M",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html": {
     "date": "2026-12-21T14:30:53.320000+00:00",
