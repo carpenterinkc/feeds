@@ -188,6 +188,15 @@
     "title": "Building always-on agents",
     "url": "https://claude.com/resources/articles/building-always-on-agents"
   },
+  "https://claude.com/resources/articles/claude-3d-builds": {
+    "date": "2026-12-21T12:00:00+00:00",
+    "description": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+    "first_seen": "2026-12-22T17:39:32+00:00",
+    "image": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+    "published": "2026-12-21",
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
   "https://claude.com/resources/articles/claude-code-mods": {
     "date": "2026-10-01T12:00:00+00:00",
     "description": "Mods are small TypeScript functions that change how Claude Code works. Rewrite prompts, block risky commands, add custom UI, or replace built-in features. Write one yourself or ask Claude Code to write it, then share it as a plugin.",

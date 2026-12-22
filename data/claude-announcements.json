@@ -161,6 +161,15 @@
     "title": "Building agents: When to fold subagents into your main agent loop",
     "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop"
   },
+  "https://claude.com/resources/articles/claude-3d-builds": {
+    "date": "2026-12-21T12:00:00+00:00",
+    "description": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+    "first_seen": "2026-12-22T17:39:31+00:00",
+    "image": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+    "published": "2026-12-21",
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
   "https://claude.com/resources/articles/claude-duet": {
     "date": "2026-10-21T12:00:00+00:00",
     "description": "Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro and Max subscribers in the US.",
