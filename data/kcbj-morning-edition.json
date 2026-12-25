@@ -23,18 +23,6 @@
     "title": "A year of upheaval puts billable hours in the spotlight for law firms",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html"
   },
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "KC bagel shop plans Leawood expansion",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/luca-bagel-second-location-leawood-lease-deal.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "How $612M De Soto project could pump power into the grid",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/nextera-energy-battery-storage-project-astra-park.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
@@ -170,7 +158,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/22/brookside-shops-tenant-solidcore-vitamin-shoppe.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T22:26:01+00:00",
-    "title": "Brookside's retail scene will get more fit",
+    "title": "Brookside Shops adds new tenant",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/brookside-shops-tenant-solidcore-vitamin-shoppe.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/busey-bank-zach-fee-president-regional-banking.html": {
@@ -194,7 +182,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/22/lockton-trade-ecrets-lawsuit-howden-gary-giulietti.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T22:26:01+00:00",
-    "title": "Lockton sues former exec, claims trade secret violations",
+    "title": "Lockton sues former executive and his son",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/lockton-trade-ecrets-lawsuit-howden-gary-giulietti.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/maxim-golf-kansas-city-desert-lakes-golf-course.html": {
@@ -206,13 +194,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/22/nelson-mullins-shook-hardy-chris-cotton-kc-office.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T17:39:36+00:00",
-    "title": "Shook lawyers bolt to open national firm's new KC office",
+    "title": "National law firm opens KC office",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/nelson-mullins-shook-hardy-chris-cotton-kc-office.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T22:26:01+00:00",
-    "title": "Co-developer buys out partner in Liberty buildings for $90M",
+    "title": "Liberty industrial facilities sell for $90M",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/ai-hiring-practices-labor-market-higher-education.html": {
@@ -224,61 +212,73 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/23/bnim-leadership-ramaswami-pfeiffer-architecture.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T16:29:01+00:00",
-    "title": "For BNIM leadership, six heads are better than one",
+    "title": "Why BNIM traded a CEO for a six-person leadership team",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/bnim-leadership-ramaswami-pfeiffer-architecture.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/keller-williams-platinum-commissions-junk-fees.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T21:26:04+00:00",
-    "title": "KC-area residential real estate firm faces commission litigation",
+    "title": "KC-area Keller Williams office may face class action over 'junk fees'",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/keller-williams-platinum-commissions-junk-fees.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/pb-j-restaurants-consulting-business-retention.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T16:29:01+00:00",
-    "title": "PB&J's consulting work becomes key ingredient in retention",
+    "title": "PB&J Restaurants' consulting work drives growth, retention",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/pb-j-restaurants-consulting-business-retention.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/steakm-takem-panchos-mexican-food-restaurants.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T16:29:01+00:00",
-    "title": "Pancho's will take former Steak'M Take'M space",
+    "title": "Pancho's will open location on Troost",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/steakm-takem-panchos-mexican-food-restaurants.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/sunflower-twin-villas-de-soto-duplexes-sunflower.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T21:26:04+00:00",
-    "title": "More housing targets area around Panasonic plant",
+    "title": "De Soto may add 232 duplex units near Panasonic",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/sunflower-twin-villas-de-soto-duplexes-sunflower.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/the-farm-at-cedar-creek-olathe-townhome-houses.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T16:29:01+00:00",
-    "title": "Olathe planners advance 244-acre mixed-use project",
+    "title": "Olathe plan eyes 256 homes, 128 townhome units",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/the-farm-at-cedar-creek-olathe-townhome-houses.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/clarkson-construction-interstate-70-st-louis.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-24T15:08:29+00:00",
-    "title": "How Clarkson's I-70 work will make inroads in St. Louis",
+    "title": "Clarkson's road to growth in St. Louis goes through I-70",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/clarkson-construction-interstate-70-st-louis.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/country-club-plaza-johnny-was-presley-pierce-qvc.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-24T15:08:29+00:00",
-    "title": "Plaza fills former Johnny Was space",
+    "title": "Plaza fills space vacant almost a year",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/country-club-plaza-johnny-was-presley-pierce-qvc.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/24/healthcare-facilities-umkc-ku-hca-childrens-mercy.html": {
+    "date": "2026-12-24T12:00:00+00:00",
+    "first_seen": "2026-12-25T00:39:55+00:00",
+    "title": "These 6 KC-area health facilities target 2027 debuts",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/healthcare-facilities-umkc-ku-hca-childrens-mercy.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html": {
+    "date": "2026-12-24T12:00:00+00:00",
+    "first_seen": "2026-12-25T00:39:55+00:00",
+    "title": "JoCo rental townhome project is almost half-leased",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/miller-group-esop-manning-insurance-brokerage-risk.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-24T15:08:29+00:00",
-    "title": "KC insurance broker goes ESOP: 'We want to share the wealth'",
+    "title": "Family-owned KC company will go ESOP after 65 years",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/miller-group-esop-manning-insurance-brokerage-risk.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/molzer-west-bottoms-redevelopment-someraroad.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-24T15:08:29+00:00",
-    "title": "Molzer eyes large-scale West Bottoms project",
+    "title": "West Bottoms may get another big redevelopment project",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/molzer-west-bottoms-redevelopment-someraroad.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html": {
