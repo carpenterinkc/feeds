@@ -1,28 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "Cushman exec leaves to lead CBRE's KC office",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/cbre-andrew-green-cushman-wakefield-cre.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Kansas City construction firm promotes six",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/garney-construction-six-vice-president-promotions.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T17:05:07+00:00",
-    "title": "Hawthorne Plaza adds a trio of tenants",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/hawthorne-plaza-retail-roundup-overland-park.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html": {
-    "date": "2026-12-16T12:00:00+00:00",
-    "first_seen": "2026-12-16T23:25:02+00:00",
-    "title": "A year of upheaval puts billable hours in the spotlight for law firms",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/16/law-firms-weil-billable-hour-ai-tools-2027.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html": {
     "date": "2026-12-17T12:00:00+00:00",
     "first_seen": "2026-12-17T16:29:28+00:00",
@@ -58,12 +34,6 @@
     "first_seen": "2026-12-17T23:52:54+00:00",
     "title": "Kustom may miss key deadline in TFL deal",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/kustom-entertainment-tickets-for-less-acquisition.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html": {
-    "date": "2026-12-17T12:00:00+00:00",
-    "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Auditor: Northland district over-collected sales tax",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/tremont-square-tdd-sales-tax-audit-fitzpatrick.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html": {
     "date": "2026-12-18T12:00:00+00:00",
@@ -200,7 +170,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html": {
     "date": "2026-12-22T12:00:00+00:00",
     "first_seen": "2026-12-22T22:26:01+00:00",
-    "title": "Liberty industrial facilities sell for $90M",
+    "title": "Liberty industrial portfolio sells for $90M",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/22/washington-capital-opus-liberty-logistic.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/ai-hiring-practices-labor-market-higher-education.html": {
@@ -212,7 +182,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/23/bnim-leadership-ramaswami-pfeiffer-architecture.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T16:29:01+00:00",
-    "title": "Why BNIM traded a CEO for a six-person leadership team",
+    "title": "Why BNIM traded a CEO for a six-leader team",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/bnim-leadership-ramaswami-pfeiffer-architecture.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/keller-williams-platinum-commissions-junk-fees.html": {
@@ -236,7 +206,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/23/sunflower-twin-villas-de-soto-duplexes-sunflower.html": {
     "date": "2026-12-23T12:00:00+00:00",
     "first_seen": "2026-12-23T21:26:04+00:00",
-    "title": "De Soto may add 232 duplex units near Panasonic",
+    "title": "De Soto considers big duplex project off K-10",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/sunflower-twin-villas-de-soto-duplexes-sunflower.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/23/the-farm-at-cedar-creek-olathe-townhome-houses.html": {
@@ -244,6 +214,12 @@
     "first_seen": "2026-12-23T16:29:01+00:00",
     "title": "Mixed-use Olathe campus may neighbor quarry",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/the-farm-at-cedar-creek-olathe-townhome-houses.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/23/workers-boundaries-remote-hybrid-ai-doomscroll.html": {
+    "date": "2026-12-23T12:00:00+00:00",
+    "first_seen": "2026-12-28T17:27:37+00:00",
+    "title": "Workers are setting a firm boundary going into 2027",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/23/workers-boundaries-remote-hybrid-ai-doomscroll.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/clarkson-construction-interstate-70-st-louis.html": {
     "date": "2026-12-24T12:00:00+00:00",
@@ -280,6 +256,30 @@
     "first_seen": "2026-12-24T15:08:29+00:00",
     "title": "Molzer eyes large-scale West Bottoms project",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/molzer-west-bottoms-redevelopment-someraroad.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html": {
+    "date": "2026-12-28T12:00:00+00:00",
+    "first_seen": "2026-12-28T17:27:37+00:00",
+    "title": "Two Kansas City CEOs make national sports list",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/28/raymore-peculiar-bus-drivers-vote-join-teamsters.html": {
+    "date": "2026-12-28T12:00:00+00:00",
+    "first_seen": "2026-12-28T17:27:37+00:00",
+    "title": "District's bus drivers vote to unionize",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/raymore-peculiar-bus-drivers-vote-join-teamsters.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html": {
+    "date": "2026-12-28T12:00:00+00:00",
+    "first_seen": "2026-12-28T17:27:37+00:00",
+    "title": "UMB expects Jan. 31 close for $500M acquisition",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html"
+  },
+  "https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html": {
+    "date": "2026-12-28T14:30:45.067000+00:00",
+    "first_seen": "2026-12-28T17:27:37+00:00",
+    "title": "Volleyball tourneys will bring spike in KC's 2027 visitor count",
+    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html"
   },
   "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html": {
     "date": "2026-12-21T14:30:53.320000+00:00",
