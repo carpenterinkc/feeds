@@ -11,18 +11,6 @@
     "title": "Chiefs' move to KCK: What we know (so far)",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/chiefs-kck-stadium-move-star-bonds-populous-olathe.html"
   },
-  "https://www.bizjournals.com/kansascity/news/2026/12/18/childrens-mercy-oreilly-pediatric-springfield.html": {
-    "date": "2026-12-18T12:00:00+00:00",
-    "first_seen": "2026-12-18T23:12:51+00:00",
-    "title": "Children's Mercy opens Springfield pediatric center",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/childrens-mercy-oreilly-pediatric-springfield.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/18/limestone-de-soto-housing-grocery-retail-grata.html": {
-    "date": "2026-12-18T12:00:00+00:00",
-    "first_seen": "2026-12-18T23:12:51+00:00",
-    "title": "De Soto may add grocery store off K-10",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/limestone-de-soto-housing-grocery-retail-grata.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/chiefs-land-sales-olathe-kck-stadium-hunt-manica.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
@@ -200,7 +188,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-25T00:39:55+00:00",
-    "title": "JoCo rental townhome project is almost half-leased",
+    "title": "Build-to-rent townhome project in Spring Hill finishes",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/miller-group-esop-manning-insurance-brokerage-risk.html": {
@@ -224,13 +212,13 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-29T01:12:09+00:00",
-    "title": "Here are 6 projects to watch in De Soto",
+    "title": "De Soto lines up $11B in CRE projects",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T17:27:37+00:00",
-    "title": "Two Kansas City CEOs make national sports list",
+    "title": "List of sports' 'Impact CEOs' picks two in KC",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/raymore-peculiar-bus-drivers-vote-join-teamsters.html": {
@@ -248,20 +236,32 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-29T01:12:09+00:00",
-    "title": "Westport hotel gets new owner",
+    "title": "AC Hotel in KC gets new owner",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T16:36:20+00:00",
-    "title": "100 KC people to add to your contact list going into 2027",
+    "title": "100 KC people to add to your contact list in 2027",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/29/7-brew-overland-park-wendys-redevelopment-coffee.html": {
+    "date": "2026-12-29T12:00:00+00:00",
+    "first_seen": "2026-12-29T22:22:44+00:00",
+    "title": "Coffee chain may replace former OP Wendy's",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/7-brew-overland-park-wendys-redevelopment-coffee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T16:36:20+00:00",
-    "title": "AMC posts record Christmas weekend revenue",
+    "title": "AMC sets revenue record",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/29/royals-stadium-rays-financing.html": {
+    "date": "2026-12-29T12:00:00+00:00",
+    "first_seen": "2026-12-29T22:22:44+00:00",
+    "title": "Advocacy group slams Royals' $2B stadium deal",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/royals-stadium-rays-financing.html"
   },
   "https://www.bizjournals.com/kansascity/news/economic-development": {
     "date": "2026-12-28T21:10:28.018000+00:00",
