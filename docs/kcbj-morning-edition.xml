@@ -6,14 +6,7 @@
 <description>Each story from the KCBJ Morning Edition newsletter.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/kcbj-morning-edition.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 01:12:09 +0000</lastBuildDate>
-<item>
-<title>Kansas City Philanthropy &amp; Nonprofits News</title>
-<link>https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits</link>
-<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits</guid>
-<pubDate>Mon, 28 Dec 2026 21:10:28 +0000</pubDate>
-<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
+<lastBuildDate>Tue, 29 Dec 2026 08:18:23 +0000</lastBuildDate>
 <item>
 <title>Kansas City Economic Development News</title>
 <link>https://www.bizjournals.com/kansascity/news/economic-development</link>
@@ -22,11 +15,32 @@
 <description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/economic-development"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Kansas City Philanthropy &amp; Nonprofits News</title>
+<link>https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits</link>
+<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits</guid>
+<pubDate>Mon, 28 Dec 2026 21:10:28 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/philanthropy-and-nonprofits"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Volleyball tourneys will bring spike in KC's 2027 visitor count</title>
 <link>https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html</link>
 <guid isPermaLink="true">https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html</guid>
 <pubDate>Mon, 28 Dec 2026 14:30:45 +0000</pubDate>
 <description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>More AI regulation expected in 2027</title>
+<link>https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html</link>
+<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>De Soto's 2027 development pipeline tops $11B</title>
+<link>https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html</link>
+<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>List of sports' 'Impact CEOs' picks two in KC</title>
@@ -50,25 +64,11 @@
 <description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>De Soto's 2027 development pipeline tops $11B</title>
-<link>https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html</link>
-<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
 <title>Westport hotel changes owners</title>
 <link>https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html</link>
 <guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html</guid>
 <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>More AI regulation expected in 2027</title>
-<link>https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html</link>
-<guid isPermaLink="true">https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;a href="https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html"&gt;Read the full post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>How Clarkson's I-70 work will make inroads in St. Louis</title>
