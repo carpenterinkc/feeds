@@ -1,10 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html": {
-    "date": "2026-12-17T12:00:00+00:00",
-    "first_seen": "2026-12-17T16:29:28+00:00",
-    "title": "Ace acquires three hardware stores",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/17/ace-retail-group-hardware-stores-washington-state.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html": {
     "date": "2026-12-18T12:00:00+00:00",
     "first_seen": "2026-12-18T15:26:39+00:00",
@@ -28,12 +22,6 @@
     "first_seen": "2026-12-18T23:12:51+00:00",
     "title": "De Soto may add grocery store off K-10",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/limestone-de-soto-housing-grocery-retail-grata.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/18/springline-josh-beck-gina-james-managing-partner.html": {
-    "date": "2026-12-18T12:00:00+00:00",
-    "first_seen": "2026-12-18T23:12:51+00:00",
-    "title": "Accounting firm names new KC managing partner",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/springline-josh-beck-gina-james-managing-partner.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/chiefs-land-sales-olathe-kck-stadium-hunt-manica.html": {
     "date": "2026-12-21T12:00:00+00:00",
@@ -212,7 +200,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-25T00:39:55+00:00",
-    "title": "Build-to-rent townhome project in Spring Hill finishes",
+    "title": "JoCo rental townhome project is almost half-leased",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/miller-group-esop-manning-insurance-brokerage-risk.html": {
@@ -230,38 +218,50 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-29T01:12:09+00:00",
-    "title": "More AI regulation expected in 2027",
+    "title": "AI is growing fast. So is the push to rein it in.",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/ai-tech-laws-regulation-increase-2027.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-29T01:12:09+00:00",
-    "title": "De Soto's 2027 development pipeline tops $11B",
+    "title": "Here are 6 projects to watch in De Soto",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/de-soto-real-estate-data-center-apartment-grocery.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T17:27:37+00:00",
-    "title": "List of sports' 'Impact CEOs' picks two in KC",
+    "title": "Two Kansas City CEOs make national sports list",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/kramer-liebert-make-sports-impact-ceos-list.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/raymore-peculiar-bus-drivers-vote-join-teamsters.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T17:27:37+00:00",
-    "title": "Ray-Pec bus drivers vote to get on board with Teamsters",
+    "title": "District's bus drivers vote to unionize",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/raymore-peculiar-bus-drivers-vote-join-teamsters.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T17:27:37+00:00",
-    "title": "UMB clears regulatory hurdles for $500M California deal",
+    "title": "UMB expects Jan. 31 close for $500M acquisition",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-29T01:12:09+00:00",
-    "title": "Westport hotel changes owners",
+    "title": "Westport hotel gets new owner",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html": {
+    "date": "2026-12-29T12:00:00+00:00",
+    "first_seen": "2026-12-29T16:36:20+00:00",
+    "title": "100 KC people to add to your contact list going into 2027",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html": {
+    "date": "2026-12-29T12:00:00+00:00",
+    "first_seen": "2026-12-29T16:36:20+00:00",
+    "title": "AMC posts record Christmas weekend revenue",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html"
   },
   "https://www.bizjournals.com/kansascity/news/economic-development": {
     "date": "2026-12-28T21:10:28.018000+00:00",
