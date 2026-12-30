@@ -1,16 +1,4 @@
 {
-  "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html": {
-    "date": "2026-12-18T12:00:00+00:00",
-    "first_seen": "2026-12-18T15:26:39+00:00",
-    "title": "Prominent KC architecture firm trades CEO for managing directors",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/bnim-names-pfeiffer-ramaswami-managing-directors.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/18/chiefs-kck-stadium-move-star-bonds-populous-olathe.html": {
-    "date": "2026-12-18T12:00:00+00:00",
-    "first_seen": "2026-12-18T15:26:39+00:00",
-    "title": "Chiefs' move to KCK: What we know (so far)",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/18/chiefs-kck-stadium-move-star-bonds-populous-olathe.html"
-  },
   "https://www.bizjournals.com/kansascity/news/2026/12/21/chiefs-land-sales-olathe-kck-stadium-hunt-manica.html": {
     "date": "2026-12-21T12:00:00+00:00",
     "first_seen": "2026-12-21T22:29:42+00:00",
@@ -52,18 +40,6 @@
     "first_seen": "2026-12-21T22:29:42+00:00",
     "title": "KC firm shuts down; lawyers scatter to new jobs",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/mcdowell-rice-smith-buchanan-pete-smith-closed.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/21/mcelroys-contractor-kansas-city-expansion.html": {
-    "date": "2026-12-21T12:00:00+00:00",
-    "first_seen": "2026-12-21T22:29:42+00:00",
-    "title": "Topeka contractors open office in Lenexa",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/mcelroys-contractor-kansas-city-expansion.html"
-  },
-  "https://www.bizjournals.com/kansascity/news/2026/12/21/umb-financial-jumps-russell-1000-index-footprint.html": {
-    "date": "2026-12-21T12:00:00+00:00",
-    "first_seen": "2026-12-21T15:03:36+00:00",
-    "title": "Market value puts UMB on large-cap stock index",
-    "url": "https://www.bizjournals.com/kansascity/news/2026/12/21/umb-financial-jumps-russell-1000-index-footprint.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/22/ai-noncompete-employee-trade-secrets.html": {
     "date": "2026-12-22T12:00:00+00:00",
@@ -188,7 +164,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html": {
     "date": "2026-12-24T12:00:00+00:00",
     "first_seen": "2026-12-25T00:39:55+00:00",
-    "title": "Build-to-rent townhome project in Spring Hill finishes",
+    "title": "JoCo rental townhome project is almost half-leased",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/24/hidden-hills-build-to-rent-townhome-houses-sallee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/24/miller-group-esop-manning-insurance-brokerage-risk.html": {
@@ -248,20 +224,44 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/29/7-brew-overland-park-wendys-redevelopment-coffee.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T22:22:44+00:00",
-    "title": "Coffee chain may replace former OP Wendy's",
+    "title": "7 Brew may replace former OP Wendy's",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/7-brew-overland-park-wendys-redevelopment-coffee.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T16:36:20+00:00",
-    "title": "AMC sets revenue record",
+    "title": "'Dune' and 'Avengers' help AMC set records",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/amc-revenue-records-2026-christmas-weekend.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/29/pay-raises-salary-2027-ai-skills.html": {
+    "date": "2026-12-29T12:00:00+00:00",
+    "first_seen": "2026-12-30T17:25:12+00:00",
+    "title": "Specialized skills will command higher pay in 2027",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/pay-raises-salary-2027-ai-skills.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/29/royals-stadium-rays-financing.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T22:22:44+00:00",
-    "title": "Advocacy group slams Royals' $2B stadium deal",
+    "title": "Group calls Royals stadium deal worst of 2026",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/royals-stadium-rays-financing.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/30/former-joann-fabrics-in-kc-lands-tenant.html": {
+    "date": "2026-12-30T12:00:00+00:00",
+    "first_seen": "2026-12-30T17:25:12+00:00",
+    "title": "Former JoAnn Fabrics space adds new retailer",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/30/former-joann-fabrics-in-kc-lands-tenant.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/30/kc-retropros-3d-printing-historic-buildings.html": {
+    "date": "2026-12-30T12:00:00+00:00",
+    "first_seen": "2026-12-30T17:25:12+00:00",
+    "title": "How KCK firm 3D prints historic building parts",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/30/kc-retropros-3d-printing-historic-buildings.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/30/pizza-wings-expansion-james-beard-jimmy-breweries.html": {
+    "date": "2026-12-30T12:00:00+00:00",
+    "first_seen": "2026-12-30T17:25:12+00:00",
+    "title": "KC pizza restaurant expands to OP brewery",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/30/pizza-wings-expansion-james-beard-jimmy-breweries.html"
   },
   "https://www.bizjournals.com/kansascity/news/economic-development": {
     "date": "2026-12-28T21:10:28.018000+00:00",
