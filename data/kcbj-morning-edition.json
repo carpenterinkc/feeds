@@ -170,7 +170,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html": {
     "date": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T17:27:37+00:00",
-    "title": "UMB expects Jan. 31 close for $500M acquisition",
+    "title": "Read Story.",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/28/umb-financial-regulators-ok-el-dorado-acquisition.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/28/westport-ac-marriott-hotel.html": {
@@ -182,7 +182,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html": {
     "date": "2026-12-29T12:00:00+00:00",
     "first_seen": "2026-12-29T16:36:20+00:00",
-    "title": "2026 Roundup: All KCBJ's '20 to Know' in one spot",
+    "title": "100 KC people to add to your contact list going into 2027",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/29/2026-in-review-people-to-know-in-five-industries.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/29/7-brew-overland-park-wendys-redevelopment-coffee.html": {
@@ -218,7 +218,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/30/foutch-brothers-northland-office-residential.html": {
     "date": "2026-12-30T12:00:00+00:00",
     "first_seen": "2026-12-30T22:50:52+00:00",
-    "title": "Northland office-to-apartments conversion expands",
+    "title": "Developer adds to Northland apartment project",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/30/foutch-brothers-northland-office-residential.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/30/kc-retropros-3d-printing-historic-buildings.html": {
@@ -236,7 +236,7 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/30/pizza-wings-expansion-james-beard-jimmy-breweries.html": {
     "date": "2026-12-30T12:00:00+00:00",
     "first_seen": "2026-12-30T17:25:12+00:00",
-    "title": "Jimmy B's Pizza will expand to OP brewery",
+    "title": "KC pizza restaurant expands to OP brewery",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/30/pizza-wings-expansion-james-beard-jimmy-breweries.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/30/shamrock-roofing-ai-trussi.html": {
@@ -254,25 +254,31 @@
   "https://www.bizjournals.com/kansascity/news/2026/12/31/eca-hiring-500-electricians.html": {
     "date": "2026-12-31T12:00:00+00:00",
     "first_seen": "2026-12-31T18:09:22+00:00",
-    "title": "OP contractor plans to hire 500 electricians",
+    "title": "OP contractor will hire 500 electricians",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/31/eca-hiring-500-electricians.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/31/metonic-sloan-douglas-station-lee-summit.html": {
     "date": "2026-12-31T12:00:00+00:00",
     "first_seen": "2026-12-31T23:28:26+00:00",
-    "title": "New Lee's Summit apartments change owners",
+    "title": "Lee's Summit apartments sell",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/31/metonic-sloan-douglas-station-lee-summit.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/31/overland-property-group-hunt-captial-apartments.html": {
     "date": "2026-12-31T12:00:00+00:00",
     "first_seen": "2026-12-31T18:09:22+00:00",
-    "title": "Developer secures $50M to overhaul KC apartments",
+    "title": "South KC apartments will get $50M overhaul",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/31/overland-property-group-hunt-captial-apartments.html"
+  },
+  "https://www.bizjournals.com/kansascity/news/2026/12/31/playbook-2027-10-things-business-owners-watch.html": {
+    "date": "2026-12-31T12:00:00+00:00",
+    "first_seen": "2027-01-01T19:14:20+00:00",
+    "title": "Playbook for 2027: 10 things to watch for business owners",
+    "url": "https://www.bizjournals.com/kansascity/news/2026/12/31/playbook-2027-10-things-business-owners-watch.html"
   },
   "https://www.bizjournals.com/kansascity/news/2026/12/31/vertice-italian-opening-kc-plaza.html": {
     "date": "2026-12-31T12:00:00+00:00",
     "first_seen": "2026-12-31T23:28:26+00:00",
-    "title": "Plaza sets opening for Italian restaurant",
+    "title": "Italian restaurant sets opening on the Plaza",
     "url": "https://www.bizjournals.com/kansascity/news/2026/12/31/vertice-italian-opening-kc-plaza.html"
   },
   "https://www.bizjournals.com/kansascity/news/economic-development": {
@@ -292,11 +298,5 @@
     "first_seen": "2026-12-28T17:27:37+00:00",
     "title": "Volleyball tourneys will bring spike in KC's 2027 visitor count",
     "url": "https://www.bizjournals.com/kansascity/research/lists/2026/conventions-events-ncaa-tourney-volleyball-soccer.html"
-  },
-  "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html": {
-    "date": "2026-12-21T14:30:53.320000+00:00",
-    "first_seen": "2026-12-18T15:26:39+00:00",
-    "title": "6 KC-area executive search firms fill 70 C-level jobs",
-    "url": "https://www.bizjournals.com/kansascity/research/lists/2026/executive-search-firms-c-level-cbiz.html"
   }
 }
