@@ -6,7 +6,7 @@
 <description>Agents posts from the Claude blog.</description>
 <atom:link href="https://carpenterinkc.github.io/feeds/claude-agents.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 07:11:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 14:26:32 +0000</lastBuildDate>
 <item>
 <title>Turn ideas into physical objects with Claude 3D Builds</title>
 <link>https://claude.com/resources/articles/claude-3d-builds</link>
